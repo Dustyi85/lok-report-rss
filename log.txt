@@ -1,4 +1,4 @@
-=== LOG DURCHLAUF VOM 2026-12-07 18:57:17 ===
+=== LOG DURCHLAUF VOM 2026-12-08 06:57:18 ===
 Artikel insgesamt: 20
 
 [2026-12-07 18:00:00 +0100] Natobahn: Frille bei Minden | Bilder: DSC_7692_00001shopkl.jpg | URLs: https://lok-report.de/images/news/news_2026_49/DSC_7692_00001shopkl.jpg
@@ -19,5 +19,5 @@ Artikel insgesamt: 20
 [2026-12-07 11:00:00 +0100] Großbritannien: Immer mehr CCTV-Kameras zur Erhöhung der Sicherheit auf den Bahnhöfen | Bilder: 3wa6figez25injpx9pqxn1.jpg | URLs: https://lok-report.de/images/news/news_2026_48/3wa6figez25injpx9pqxn1.jpg
 [2026-12-07 10:45:00 +0100] Österreich: Stationsfest zum Wiederaufbau der Station Lobau | Bilder: Rathaus.CIayEA-H.jpg | URLs: https://lok-report.de/images/news/news_2026_49/Rathaus.CIayEA-H.jpg
 [2026-12-07 10:30:00 +0100] Griechenland: Konzessionsvertrag über Logistikzentrum Thriasio II unterzeichnet | Bilder: 1000034453.jpg-1.jpg,it3-1.jpg | URLs: https://lok-report.de/images/news/news_2026_48/1000034453.jpg-1.jpg,https://lok-report.de/images/news/news_2026_48/it3-1.jpg
-[2026-12-07 10:15:00 +0100] VDV:  Beantragung der Trassenpreis-Absenkung braucht jetzt eine schnelle Umsetzung | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-07 10:15:00 +0100] Bayern:  Korridorsanierung und Systemumstellung größte Herausforderungen bei der BRB zum Fahrplanwechsel | Bilder: KEIN_BILD | URLs: KEIN_BILD
+[2026-12-07 10:15:00 +0100] VDV:  Beantragung der Trassenpreis-Absenkung braucht jetzt eine schnelle Umsetzung | Bilder: KEIN_BILD | URLs: KEIN_BILD
