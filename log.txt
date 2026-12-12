@@ -1,6 +1,10 @@
-=== LOG DURCHLAUF VOM 2026-12-11 23:41:38 ===
+=== LOG DURCHLAUF VOM 2026-12-12 14:03:10 ===
 Artikel insgesamt: 20
 
+[2026-12-12 13:00:00 +0100] Sachsen: Es läuft etwas gewaltig schief im Bahnwesen – Der Fahrgastverband PRO BAHN kommentiert den Fahrplanwechsel in Ostsachsen | Bilder: KEIN_BILD | URLs: KEIN_BILD
+[2026-12-12 12:00:00 +0100] Ziegel für die Dampflok - Bauarbeiten an der neuen Lokhalle gehen voran. | Bilder: l1.jpg,l2.jpg,l3.jpg,l4.jpg,l5.jpg | URLs: https://lok-report.de/images/news/news_2026_49/l1.jpg,https://lok-report.de/images/news/news_2026_49/l2.jpg,https://lok-report.de/images/news/news_2026_49/l3.jpg,https://lok-report.de/images/news/news_2026_49/l4.jpg,https://lok-report.de/images/news/news_2026_49/l5.jpg
+[2026-12-12 11:00:00 +0100] KolejDEPL/Pro Bahn: Neue RB 93 Cottbus – Legnica, sonst Stillstand beim Fahrplanwechsel | Bilder: kolej.jpg | URLs: https://lok-report.de/images/news/news_2026_49/kolej.jpg
+[2026-12-12 10:00:00 +0100] 248 096 | Bilder: IMG_8802-2026-12-04-248-096-Lintorf-Foto-Martin-Wehmeyer.jpg,IMG_8806-248-096-Lintorf-Foto-Martin-Wehmeyer.jpg | URLs: https://lok-report.de/images/news/news_2026_49/IMG_8802-2026-12-04-248-096-Lintorf-Foto-Martin-Wehmeyer.jpg,https://lok-report.de/images/news/news_2026_49/IMG_8806-248-096-Lintorf-Foto-Martin-Wehmeyer.jpg
 [2026-12-11 19:30:00 +0100] Baden-Württemberg: Verbandsversammlung bestätigt Eugen Höschele als RSBNA-Verbandsvorsitzenden und beschließt nächste Planungsschritte für Straßenbahnstrecken und Betriebshof | Bilder: 20261211_ZVRSBNA_Wahl_VV_Höschele_Stellv_OB_Keck.jpg | URLs: https://lok-report.de/images/news/news_2026_49/20261211_ZVRSBNA_Wahl_VV_Höschele_Stellv_OB_Keck.jpg
 [2026-12-11 19:15:00 +0100] DBV: Kritik an mangelnder Zuverlässigkeit und unzureichendem Service im Bahnverkehr | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-11 19:00:00 +0100] Rheinland-Pfalz/Saarland: Zweckverband ÖPNV realisiert zum Fahrplanwechsel Verbesserungen im Angebot auf der Schiene | Bilder: PI-44----BEMU-in-Bf-Lauterecken-Aufn.-fritz-engbarth.jpg | URLs: https://lok-report.de/images/news/news_2026_49/PI-44----BEMU-in-Bf-Lauterecken-Aufn.-fritz-engbarth.jpg
@@ -17,7 +21,3 @@ Artikel insgesamt: 20
 [2026-12-11 15:04:00 +0100] Rheinland-Pfalz: Verbandsversammlung ZÖPNV Süd in Neustadt | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-11 15:00:00 +0100] Sachsen: Möglichkeiten der Digitalisierung bei Planfeststellungsverfahren | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-11 14:50:00 +0100] Schleswig-Holstein: Neuer Haltepunkt Schnelsen Süd eröffnet | Bilder: schnsued.jpg | URLs: https://lok-report.de/images/news/news_2026_49/schnsued.jpg
-[2026-12-11 14:48:00 +0100] Baden-Württemberg: DB startet mit vorbereitenden Arbeiten zum Ausbau Gäubahn Anfang 2027 | Bilder: KEIN_BILD | URLs: KEIN_BILD
-[2026-12-11 14:30:00 +0100] GATX: Sicherheit im Fokus unserer unternehmenseigenen Werkstatt WSO | Bilder: KEIN_BILD | URLs: KEIN_BILD
-[2026-12-11 14:30:00 +0100] Fahrplanwechsel: Meldungen zum Fahrplanwechsel in den Bundesländern [Update] | Bilder: Oberbayern-Suedostbayernbahn.jpg,Fahrplan.jpg | URLs: https://lok-report.de/images/news/news_2026_49/Oberbayern-Suedostbayernbahn.jpg,https://lok-report.de/images/news/news_2026_49/Fahrplan.jpg
-[2026-12-11 14:27:00 +0100] VTG: Michael Eckelsberger legt seine Ämter zum Jahresende 2026 nieder | Bilder: KEIN_BILD | URLs: KEIN_BILD
