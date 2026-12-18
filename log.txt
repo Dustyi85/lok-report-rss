@@ -1,7 +1,9 @@
-=== LOG DURCHLAUF VOM 2026-12-18 16:39:57 ===
+=== LOG DURCHLAUF VOM 2026-12-18 22:27:34 ===
 Artikel insgesamt: 20
 
+[2026-12-18 17:51:00 +0100] Bayern/Tschechien: Ab Montag, 21.12.2026 alex mit verminderter Kapazität unterwegs | Bilder: img_5706.jpg,img_6777.jpg | URLs: https://lok-report.de/images/news/news_2026_50/img_5706.jpg,https://lok-report.de/images/news/news_2026_50/img_6777.jpg
 [2026-12-18 16:00:00 +0100] Wechselvolles Einsatzgebiet | Bilder: 1000087227.jpg,1000087222.jpg | URLs: https://lok-report.de/images/news/news_2026_50/1000087227.jpg,https://lok-report.de/images/news/news_2026_50/1000087222.jpg
+[2026-12-18 15:20:00 +0100] Hessen: Frankfurt Hauptbahnhof – Neuer Bereich der B-Ebene eröffnet | Bilder: frb.jpg | URLs: https://lok-report.de/images/news/news_2026_50/frb.jpg
 [2026-12-18 15:00:00 +0100] Hessen: Neue Hanauer Hauptbahnhofbrücke eröffnet | Bilder: hanau.jpg | URLs: https://lok-report.de/images/news/news_2026_50/hanau.jpg
 [2026-12-18 14:40:00 +0100] VTG: Neue europäische Sicherheitsmaßnahmen erhöhen den Wartungsaufwand für Güterwagen | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-18 14:20:00 +0100] Sachsen: Neue Brücke in Mittelherwigsdorf soll vor Weihnachten in Betrieb gehen | Bilder: KEIN_BILD | URLs: KEIN_BILD
@@ -19,5 +21,3 @@ Artikel insgesamt: 20
 [2026-12-18 11:45:00 +0100] Italien: Stadler baut 44 zusätzliche Fahrzeuge für Ente Autonomo Volturno | Bilder: eav-etr300-(13).jpg | URLs: https://lok-report.de/images/news/news_2026_50/eav-etr300-(13).jpg
 [2026-12-18 11:35:00 +0100] Rail Vision Ltd: Mehr Sicherheit auf Europas Schienen – Wie künstliche Intelligenz Gefahren früher erkennen kann | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-18 11:31:00 +0100] BMV/Deutsche Bahn: Historisches Investitionspaket – Leistungsvereinbarung InfraGO unterzeichnet | Bilder: bmvlv.jpg,db312870.jpg,db312866.jpg,db312873.jpg | URLs: https://lok-report.de/images/news/news_2026_50/bmvlv.jpg,https://lok-report.de/images/news/news_2026_50/db312870.jpg,https://lok-report.de/images/news/news_2026_50/db312866.jpg,https://lok-report.de/images/news/news_2026_50/db312873.jpg
-[2026-12-18 11:26:00 +0100] SCI Verkehr: Freude über die Unterzeichnung der LV InfraGO | Bilder: sci.jpg | URLs: https://lok-report.de/images/news/news_2026_50/sci.jpg
-[2026-12-18 11:15:00 +0100] Stadler: Relevante Fortschritte bei der Verminderung von Erschütterungen der TINA-Straßenbahnen | Bilder: KEIN_BILD | URLs: KEIN_BILD
