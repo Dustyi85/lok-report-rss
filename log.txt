@@ -1,6 +1,7 @@
-=== LOG DURCHLAUF VOM 2026-12-26 01:45:46 ===
+=== LOG DURCHLAUF VOM 2026-12-26 10:16:27 ===
 Artikel insgesamt: 20
 
+[2026-12-26 10:00:00 +0100] Vorweihnachtliche Bilder aus Heisede | Bilder: a_2026-12-22_bbl-4185-154_heisede_v1.jpg,b_2026-12-22_dr-243-145_heisede_v1.jpg | URLs: https://lok-report.de/images/news/news_2026_51/a_2026-12-22_bbl-4185-154_heisede_v1.jpg,https://lok-report.de/images/news/news_2026_51/b_2026-12-22_dr-243-145_heisede_v1.jpg
 [2026-12-25 18:00:00 +0100] Weihnachts-Straßenbahn Cottbus | Bilder: img_4998.jpg,img_5077.jpg,img_5098.jpg,img_4964.jpg | URLs: https://lok-report.de/images/news/news_2026_51/img_4998.jpg,https://lok-report.de/images/news/news_2026_51/img_5077.jpg,https://lok-report.de/images/news/news_2026_51/img_5098.jpg,https://lok-report.de/images/news/news_2026_51/img_4964.jpg
 [2026-12-25 17:00:00 +0100] Schweiz: BVZ Deh 4/4 23 wieder im alten Gewand unterwegs | Bilder: bvz-23-visp-ausfahrt-ri-zermatt-abend-!!!.jpg,bvz-23-brig-umsetzen-alleine-!!.jpg,bvz-23-umsetzen-brig-bahnhofplatz!!!.jpg,bvz-23-brig-seite-mit-berg!!!.jpg,bvz-23-brig-abfàhrtbereit!!.jpg | URLs: https://lok-report.de/images/news/news_2026_51/bvz-23-visp-ausfahrt-ri-zermatt-abend-!!!.jpg,https://lok-report.de/images/news/news_2026_51/bvz-23-brig-umsetzen-alleine-!!.jpg,https://lok-report.de/images/news/news_2026_51/bvz-23-umsetzen-brig-bahnhofplatz!!!.jpg,https://lok-report.de/images/news/news_2026_51/bvz-23-brig-seite-mit-berg!!!.jpg,https://lok-report.de/images/news/news_2026_51/bvz-23-brig-abfàhrtbereit!!.jpg
 [2026-12-25 16:00:00 +0100] Niederlande: Kerst-Express | Bilder: ssn-01-1075-mit-dem-jährlichen-dpe-13491-,,kerst-express,,-nach-düsseldorf-hbf-aus-rotterdam-bei-boisheim-2.jpg,111-143-mit-re13-20073-in-venlo.jpg | URLs: https://lok-report.de/images/news/news_2026_51/ssn-01-1075-mit-dem-jährlichen-dpe-13491-,,kerst-express,,-nach-düsseldorf-hbf-aus-rotterdam-bei-boisheim-2.jpg,https://lok-report.de/images/news/news_2026_51/111-143-mit-re13-20073-in-venlo.jpg
@@ -20,4 +21,3 @@ Artikel insgesamt: 20
 [2026-12-24 09:42:00 +0100] Frankreich: Verkehrsministerium ruft zur Interessensbekundung zu Betriebsbeihilfen im kombinierten Güterverkehr | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-24 09:40:00 +0100] Frankreich: Île-de-France Mobilités schreibt T3a, T3b und T10 aus | Bilder: KEIN_BILD | URLs: KEIN_BILD
 [2026-12-24 09:38:00 +0100] DB InfraGO: WFL stellt die Bereitschaftslok 2027 zur Traktion KS Lehrte-Berlin | Bilder: KEIN_BILD | URLs: KEIN_BILD
-[2026-12-24 09:36:00 +0100] Spanien: Zwei Auftragsänderungen zur Lieferung von Güterlokomotiven an Renfe Mercancías durch Stadler | Bilder: KEIN_BILD | URLs: KEIN_BILD
